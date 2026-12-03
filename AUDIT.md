@@ -7,7 +7,7 @@ shows ⚠ even for a hard failure.
 
 ## `nhentai` — ⚠ (13✓ 2⚠ 0✗ 2⊘)
 
-**7/10 capabilities** · cover 26 KB (500×552) · sampled 8 · failed 0 · bytes min 9 KB / avg 26 KB / median 28 KB / max 41 KB · dims avg 500×552 (max 500×710) · aspect avg 0.99
+**7/10 capabilities** · cover 24 KB (500×469) · sampled 8 · failed 0 · bytes min 7 KB / avg 24 KB / median 27 KB / max 37 KB · dims avg 500×469 (max 500×710) · aspect avg 1.25
 
 > Cloudflare / IP-gated from datacenters
 
@@ -31,20 +31,21 @@ shows ⚠ even for a hard failure.
 | ✓ | `direct.pages` | direct | getSeriesPages returned 51 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
-## `e-hentai` — ⚠ (12✓ 2⚠ 0✗ 1⊘)
+## `e-hentai` — ⚠ (12✓ 3⚠ 0✗ 1⊘)
 
-**6/6 capabilities** · cover 21 KB (250×326) · sampled 8 · failed 0 · bytes min 11 KB / avg 21 KB / median 20 KB / max 30 KB · dims avg 250×326 (max 250×375) · aspect avg 0.82
+**6/6 capabilities** · cover 20 KB (236×321) · sampled 8 · failed 0 · bytes min 6 KB / avg 20 KB / median 20 KB / max 35 KB · dims avg 236×321 (max 250×375) · aspect avg 1.04
 
 > sad-panda / IP + cookie gated from datacenters
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
+| ⚠ | `read.details.author` | core | series details have no author |
 | ⚠ | `read.details.description` | core | series details have no description |
 | ⚠ | `read.details.genres` | core | series details have no genre tag group (kind: "genre") |
 | ⊘ | `favorites.read` | favorites | getFavorites needs credentials (none configured) — skipped: getFavorites threw: Error: [login-required:cookies] Sign in to e-hentai to see your favorites. |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 2 list(s) |
-| ✓ | `lists.items` | lists | list "popular" returned 51 item(s) |
+| ✓ | `lists.items` | lists | list "popular" returned 53 item(s) |
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
 | ✓ | `lists.cursor` | lists | single page (no nextCursor) |
 | ✓ | `search.items` | search | search returned 25 item(s) |
@@ -52,12 +53,12 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.descriptors` | filters | getFilters returned 3 filter(s) |
 | ✓ | `filters.effect` | filters | filter "category" changed results (25→25) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 3 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 200 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 101 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
 ## `hitomi` — ⚠ (13✓ 1⚠ 0✗)
 
-**5/8 capabilities** · cover 34 KB (477×617) · sampled 8 · failed 0 · bytes min 21 KB / avg 34 KB / median 34 KB / max 43 KB · dims avg 477×617 (max 640×640) · aspect avg 0.80
+**5/8 capabilities** · cover 47 KB (559×529) · sampled 8 · failed 0 · bytes min 36 KB / avg 47 KB / median 48 KB / max 58 KB · dims avg 559×529 (max 640×640) · aspect avg 1.11
 
 > images need the host /img-proxy (Referer-gated), unavailable in the audit
 
@@ -219,9 +220,9 @@ shows ⚠ even for a hard failure.
 | ✓ | `read.chapters` | core | got 87 ordered, uniquely-identified chapter(s) |
 | ✓ | `read.pages` | core | got 1 page(s) |
 
-## `hdoujin` — ⚠ (12✓ 2⚠ 0✗ 1⊘)
+## `hdoujin` — ⚠ (12✓ 3⚠ 0✗ 1⊘)
 
-**6/6 capabilities** · cover 26 KB (308×357) · sampled 8 · failed 0 · bytes min 21 KB / avg 26 KB / median 26 KB / max 30 KB · dims avg 308×357 (max 495×375) · aspect avg 0.87
+**6/6 capabilities** · cover — · sampled 0 · failed 8 · bytes min 0 KB / avg 0 KB / median 0 KB / max 0 KB
 
 > pages need a clearance token from a web check
 
@@ -229,6 +230,7 @@ shows ⚠ even for a hard failure.
 |:--:|---|---|---|
 | ⚠ | `direct.pages.threw` | direct | getSeriesPages threw: getSeriesPages threw: Error: [challenge:https%3A%2F%2Fhdoujin.org%2F\|Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F130.0%20Safari%2F537.36\|clearance] HDoujin wants to check this is a person before showing pages |
 | ⚠ | `read.details.author` | core | series details have no author |
+| ⚠ | `read.details.genres` | core | series details have no genre tag group (kind: "genre") |
 | ⊘ | `sort.effect` | sort | asc/desc on "date" produced identical order |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 4 list(s) |
@@ -245,7 +247,7 @@ shows ⚠ even for a hard failure.
 
 ## `schalenetwork` — ⚠ (12✓ 2⚠ 0✗ 1⊘)
 
-**6/6 capabilities** · cover 26 KB (320×452) · sampled 8 · failed 0 · bytes min 20 KB / avg 26 KB / median 25 KB / max 35 KB · dims avg 320×452 (max 320×460) · aspect avg 0.71
+**6/6 capabilities** · cover 20 KB (320×452) · sampled 1 · failed 7 · bytes min 20 KB / avg 20 KB / median 20 KB / max 20 KB · dims avg 320×452 (max 320×452) · aspect avg 0.71
 
 > pages need a clearance token from a web check
 
@@ -286,4 +288,4 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 3 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 
-_Updated 2026-12-02 by the nightly live audit ([`audit.ts`](audit.ts))._
+_Updated 2026-12-03 by the nightly live audit ([`audit.ts`](audit.ts))._
