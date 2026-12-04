@@ -7,7 +7,7 @@ shows ⚠ even for a hard failure.
 
 ## `nhentai` — ⚠ (13✓ 2⚠ 0✗ 2⊘)
 
-**7/10 capabilities** · cover 24 KB (500×469) · sampled 8 · failed 0 · bytes min 7 KB / avg 24 KB / median 27 KB / max 37 KB · dims avg 500×469 (max 500×710) · aspect avg 1.25
+**7/10 capabilities** · cover 27 KB (500×706) · sampled 8 · failed 0 · bytes min 16 KB / avg 27 KB / median 28 KB / max 35 KB · dims avg 500×706 (max 500×711) · aspect avg 0.71
 
 > Cloudflare / IP-gated from datacenters
 
@@ -28,12 +28,12 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.effect` | filters | filter "language" changed results (25→25) |
 | ✓ | `sort.options` | sort | getSortOptions returned 5 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 51 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 80 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
 ## `e-hentai` — ⚠ (12✓ 3⚠ 0✗ 1⊘)
 
-**6/6 capabilities** · cover 20 KB (236×321) · sampled 8 · failed 0 · bytes min 6 KB / avg 20 KB / median 20 KB / max 35 KB · dims avg 236×321 (max 250×375) · aspect avg 1.04
+**6/6 capabilities** · cover 19 KB (250×285) · sampled 8 · failed 0 · bytes min 12 KB / avg 19 KB / median 19 KB / max 26 KB · dims avg 250×285 (max 250×366) · aspect avg 1.03
 
 > sad-panda / IP + cookie gated from datacenters
 
@@ -45,7 +45,7 @@ shows ⚠ even for a hard failure.
 | ⊘ | `favorites.read` | favorites | getFavorites needs credentials (none configured) — skipped: getFavorites threw: Error: [login-required:cookies] Sign in to e-hentai to see your favorites. |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 2 list(s) |
-| ✓ | `lists.items` | lists | list "popular" returned 53 item(s) |
+| ✓ | `lists.items` | lists | list "popular" returned 72 item(s) |
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
 | ✓ | `lists.cursor` | lists | single page (no nextCursor) |
 | ✓ | `search.items` | search | search returned 25 item(s) |
@@ -53,12 +53,12 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.descriptors` | filters | getFilters returned 3 filter(s) |
 | ✓ | `filters.effect` | filters | filter "category" changed results (25→25) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 3 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 101 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 1046 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
 ## `hitomi` — ⚠ (13✓ 1⚠ 0✗)
 
-**5/8 capabilities** · cover 47 KB (559×529) · sampled 8 · failed 0 · bytes min 36 KB / avg 47 KB / median 48 KB / max 58 KB · dims avg 559×529 (max 640×640) · aspect avg 1.11
+**5/8 capabilities** · cover 46 KB (496×589) · sampled 8 · failed 0 · bytes min 33 KB / avg 46 KB / median 49 KB / max 54 KB · dims avg 496×589 (max 640×640) · aspect avg 0.88
 
 > images need the host /img-proxy (Referer-gated), unavailable in the audit
 
@@ -198,7 +198,7 @@ shows ⚠ even for a hard failure.
 
 ## `pawchive` — ⚠ (15✓ 2⚠ 0✗)
 
-**5/5 capabilities** · cover 8 KB (229×222) · sampled 8 · failed 0 · bytes min 5 KB / avg 8 KB / median 8 KB / max 12 KB · dims avg 229×222 (max 256×256) · aspect avg 1.04
+**5/5 capabilities** · cover 34 KB (297×297) · sampled 8 · failed 0 · bytes min 8 KB / avg 34 KB / median 40 KB / max 57 KB · dims avg 297×297 (max 360×360) · aspect avg 1.00
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
@@ -220,17 +220,15 @@ shows ⚠ even for a hard failure.
 | ✓ | `read.chapters` | core | got 87 ordered, uniquely-identified chapter(s) |
 | ✓ | `read.pages` | core | got 1 page(s) |
 
-## `hdoujin` — ⚠ (12✓ 3⚠ 0✗ 1⊘)
+## `hdoujin` — ⚠ (12✓ 1⚠ 0✗ 1⊘)
 
-**6/6 capabilities** · cover — · sampled 0 · failed 8 · bytes min 0 KB / avg 0 KB / median 0 KB / max 0 KB
+**6/6 capabilities** · cover 32 KB (277×360) · sampled 8 · failed 0 · bytes min 11 KB / avg 32 KB / median 32 KB / max 73 KB · dims avg 277×360 (max 467×407) · aspect avg 0.77
 
 > pages need a clearance token from a web check
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
 | ⚠ | `direct.pages.threw` | direct | getSeriesPages threw: getSeriesPages threw: Error: [challenge:https%3A%2F%2Fhdoujin.org%2F\|Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F130.0%20Safari%2F537.36\|clearance] HDoujin wants to check this is a person before showing pages |
-| ⚠ | `read.details.author` | core | series details have no author |
-| ⚠ | `read.details.genres` | core | series details have no genre tag group (kind: "genre") |
 | ⊘ | `sort.effect` | sort | asc/desc on "date" produced identical order |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 4 list(s) |
@@ -245,16 +243,15 @@ shows ⚠ even for a hard failure.
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
-## `schalenetwork` — ⚠ (12✓ 2⚠ 0✗ 1⊘)
+## `schalenetwork` — ⚠ (12✓ 1⚠ 0✗ 1⊘)
 
-**6/6 capabilities** · cover 20 KB (320×452) · sampled 1 · failed 7 · bytes min 20 KB / avg 20 KB / median 20 KB / max 20 KB · dims avg 320×452 (max 320×452) · aspect avg 0.71
+**6/6 capabilities** · cover 25 KB (320×452) · sampled 8 · failed 0 · bytes min 20 KB / avg 25 KB / median 25 KB / max 31 KB · dims avg 320×452 (max 320×452) · aspect avg 0.71
 
 > pages need a clearance token from a web check
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
 | ⚠ | `direct.pages.threw` | direct | getSeriesPages threw: getSeriesPages threw: Error: [challenge:https%3A%2F%2Fniyaniya.moe%2F\|Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F130.0%20Safari%2F537.36\|clearance] Schale Network wants to check this is a person before showing pages |
-| ⚠ | `read.details.author` | core | series details have no author |
 | ⊘ | `sort.effect` | sort | asc/desc on "date" produced identical order |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 4 list(s) |
@@ -288,4 +285,4 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 3 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 
-_Updated 2026-12-03 by the nightly live audit ([`audit.ts`](audit.ts))._
+_Updated 2026-12-04 by the nightly live audit ([`audit.ts`](audit.ts))._
