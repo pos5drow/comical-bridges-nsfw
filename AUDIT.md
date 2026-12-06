@@ -7,7 +7,7 @@ shows ⚠ even for a hard failure.
 
 ## `nhentai` — ⚠ (13✓ 2⚠ 0✗ 2⊘)
 
-**7/10 capabilities** · cover 28 KB (500×660) · sampled 8 · failed 0 · bytes min 20 KB / avg 28 KB / median 27 KB / max 35 KB · dims avg 500×660 (max 500×709) · aspect avg 0.80
+**7/10 capabilities** · cover 28 KB (500×706) · sampled 8 · failed 0 · bytes min 18 KB / avg 28 KB / median 26 KB / max 51 KB · dims avg 500×706 (max 500×708) · aspect avg 0.71
 
 > Cloudflare / IP-gated from datacenters
 
@@ -23,17 +23,17 @@ shows ⚠ even for a hard failure.
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
 | ✓ | `lists.cursor` | lists | single page (no nextCursor) |
 | ✓ | `search.items` | search | search returned 25 item(s) |
-| ✓ | `search.cursor` | search | nextCursor advanced to 25 further item(s) |
+| ✓ | `search.cursor` | search | nextCursor advanced to 24 further item(s) |
 | ✓ | `filters.descriptors` | filters | getFilters returned 4 filter(s) |
 | ✓ | `filters.effect` | filters | filter "language" changed results (25→25) |
 | ✓ | `sort.options` | sort | getSortOptions returned 5 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 80 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 93 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
 ## `e-hentai` — ⚠ (12✓ 3⚠ 0✗ 1⊘)
 
-**6/6 capabilities** · cover 18 KB (250×295) · sampled 8 · failed 0 · bytes min 13 KB / avg 18 KB / median 19 KB / max 23 KB · dims avg 250×295 (max 250×375) · aspect avg 0.91
+**6/6 capabilities** · cover 21 KB (245×317) · sampled 8 · failed 0 · bytes min 8 KB / avg 21 KB / median 20 KB / max 29 KB · dims avg 245×317 (max 250×375) · aspect avg 0.87
 
 > sad-panda / IP + cookie gated from datacenters
 
@@ -45,7 +45,7 @@ shows ⚠ even for a hard failure.
 | ⊘ | `favorites.read` | favorites | getFavorites needs credentials (none configured) — skipped: getFavorites threw: Error: [login-required:cookies] Sign in to e-hentai to see your favorites. |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 2 list(s) |
-| ✓ | `lists.items` | lists | list "popular" returned 57 item(s) |
+| ✓ | `lists.items` | lists | list "popular" returned 87 item(s) |
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
 | ✓ | `lists.cursor` | lists | single page (no nextCursor) |
 | ✓ | `search.items` | search | search returned 25 item(s) |
@@ -53,12 +53,12 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.descriptors` | filters | getFilters returned 3 filter(s) |
 | ✓ | `filters.effect` | filters | filter "category" changed results (25→25) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 3 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 241 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 1175 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
 ## `hitomi` — ⚠ (13✓ 1⚠ 0✗)
 
-**5/8 capabilities** · cover 56 KB (476×620) · sampled 8 · failed 0 · bytes min 29 KB / avg 56 KB / median 39 KB / max 109 KB · dims avg 476×620 (max 640×640) · aspect avg 0.79
+**5/8 capabilities** · cover 52 KB (478×620) · sampled 8 · failed 0 · bytes min 29 KB / avg 52 KB / median 46 KB / max 121 KB · dims avg 478×620 (max 640×640) · aspect avg 0.79
 
 > images need the host /img-proxy (Referer-gated), unavailable in the audit
 
@@ -76,7 +76,7 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.effect` | filters | filter "type" changed results (24→24) |
 | ✓ | `sort.options` | sort | getSortOptions returned 7 option(s) |
 | ✓ | `sort.effect` | sort | sort "latest" reorders results (asc ≠ desc) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 196 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 181 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
 ## `hentaifox` — ✓ (11✓ 0⚠ 0✗ 1⊘)
@@ -198,7 +198,7 @@ shows ⚠ even for a hard failure.
 
 ## `pawchive` — ⚠ (15✓ 2⚠ 0✗)
 
-**5/5 capabilities** · cover 34 KB (297×297) · sampled 8 · failed 0 · bytes min 8 KB / avg 34 KB / median 40 KB / max 57 KB · dims avg 297×297 (max 360×360) · aspect avg 1.00
+**5/5 capabilities** · cover 28 KB (272×272) · sampled 8 · failed 0 · bytes min 7 KB / avg 28 KB / median 21 KB / max 57 KB · dims avg 272×272 (max 360×360) · aspect avg 1.00
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
@@ -220,9 +220,9 @@ shows ⚠ even for a hard failure.
 | ✓ | `read.chapters` | core | got 87 ordered, uniquely-identified chapter(s) |
 | ✓ | `read.pages` | core | got 1 page(s) |
 
-## `hdoujin` — ⚠ (12✓ 2⚠ 0✗ 1⊘)
+## `hdoujin` — ⚠ (12✓ 3⚠ 0✗ 1⊘)
 
-**6/6 capabilities** · cover 22 KB (250×350) · sampled 8 · failed 0 · bytes min 10 KB / avg 22 KB / median 26 KB / max 32 KB · dims avg 250×350 (max 250×355) · aspect avg 0.71
+**6/6 capabilities** · cover 26 KB (281×358) · sampled 8 · failed 0 · bytes min 23 KB / avg 26 KB / median 25 KB / max 32 KB · dims avg 281×358 (max 496×375) · aspect avg 0.79
 
 > pages need a clearance token from a web check
 
@@ -230,6 +230,7 @@ shows ⚠ even for a hard failure.
 |:--:|---|---|---|
 | ⚠ | `direct.pages.threw` | direct | getSeriesPages threw: getSeriesPages threw: Error: [challenge:https%3A%2F%2Fhdoujin.org%2F\|Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F130.0%20Safari%2F537.36\|clearance] HDoujin wants to check this is a person before showing pages |
 | ⚠ | `read.details.author` | core | series details have no author |
+| ⚠ | `read.details.genres` | core | series details have no genre tag group (kind: "genre") |
 | ⊘ | `sort.effect` | sort | asc/desc on "date" produced identical order |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 4 list(s) |
@@ -246,7 +247,7 @@ shows ⚠ even for a hard failure.
 
 ## `schalenetwork` — ⚠ (12✓ 1⚠ 0✗ 1⊘)
 
-**6/6 capabilities** · cover 25 KB (320×453) · sampled 8 · failed 0 · bytes min 18 KB / avg 25 KB / median 26 KB / max 33 KB · dims avg 320×453 (max 320×460) · aspect avg 0.71
+**6/6 capabilities** · cover 25 KB (320×453) · sampled 8 · failed 0 · bytes min 17 KB / avg 25 KB / median 26 KB / max 33 KB · dims avg 320×453 (max 320×460) · aspect avg 0.71
 
 > pages need a clearance token from a web check
 
@@ -286,4 +287,4 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 3 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 
-_Updated 2026-12-05 by the nightly live audit ([`audit.ts`](audit.ts))._
+_Updated 2026-12-06 by the nightly live audit ([`audit.ts`](audit.ts))._
