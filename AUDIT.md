@@ -7,7 +7,7 @@ shows ⚠ even for a hard failure.
 
 ## `nhentai` — ⚠ (13✓ 2⚠ 0✗ 2⊘)
 
-**7/10 capabilities** · cover 23 KB (500×576) · sampled 8 · failed 0 · bytes min 11 KB / avg 23 KB / median 22 KB / max 37 KB · dims avg 500×576 (max 500×709) · aspect avg 0.95
+**7/10 capabilities** · cover 27 KB (500×579) · sampled 8 · failed 0 · bytes min 19 KB / avg 27 KB / median 25 KB / max 37 KB · dims avg 500×579 (max 500×709) · aspect avg 0.95
 
 > Cloudflare / IP-gated from datacenters
 
@@ -33,7 +33,7 @@ shows ⚠ even for a hard failure.
 
 ## `e-hentai` — ⚠ (12✓ 3⚠ 0✗ 1⊘)
 
-**6/6 capabilities** · cover 20 KB (250×296) · sampled 8 · failed 0 · bytes min 9 KB / avg 20 KB / median 17 KB / max 31 KB · dims avg 250×296 (max 250×365) · aspect avg 0.87
+**6/6 capabilities** · cover 21 KB (250×317) · sampled 8 · failed 0 · bytes min 10 KB / avg 21 KB / median 21 KB / max 30 KB · dims avg 250×317 (max 250×375) · aspect avg 0.83
 
 > sad-panda / IP + cookie gated from datacenters
 
@@ -45,7 +45,7 @@ shows ⚠ even for a hard failure.
 | ⊘ | `favorites.read` | favorites | getFavorites needs credentials (none configured) — skipped: getFavorites threw: Error: [login-required:cookies] Sign in to e-hentai to see your favorites. |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 2 list(s) |
-| ✓ | `lists.items` | lists | list "popular" returned 51 item(s) |
+| ✓ | `lists.items` | lists | list "popular" returned 64 item(s) |
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
 | ✓ | `lists.cursor` | lists | single page (no nextCursor) |
 | ✓ | `search.items` | search | search returned 25 item(s) |
@@ -53,18 +53,17 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.descriptors` | filters | getFilters returned 3 filter(s) |
 | ✓ | `filters.effect` | filters | filter "category" changed results (25→25) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 3 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 198 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 404 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
-## `hitomi` — ⚠ (13✓ 1⚠ 0✗)
+## `hitomi` — ✓ (13✓ 0⚠ 0✗)
 
-**5/8 capabilities** · cover 43 KB (491×589) · sampled 8 · failed 0 · bytes min 27 KB / avg 43 KB / median 43 KB / max 65 KB · dims avg 491×589 (max 640×640) · aspect avg 0.88
+**5/8 capabilities** · cover 40 KB (500×575) · sampled 8 · failed 0 · bytes min 28 KB / avg 40 KB / median 40 KB / max 55 KB · dims avg 500×575 (max 640×640) · aspect avg 0.99
 
 > images need the host /img-proxy (Referer-gated), unavailable in the audit
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
-| ⚠ | `read.details.description` | core | series details have no description |
 | ✓ | `info.capabilities` | core | declares 8 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 12 list(s) |
 | ✓ | `lists.items` | lists | list "home-popular-today" returned 12 item(s) |
@@ -76,7 +75,7 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.effect` | filters | filter "type" changed results (24→24) |
 | ✓ | `sort.options` | sort | getSortOptions returned 7 option(s) |
 | ✓ | `sort.effect` | sort | sort "latest" reorders results (asc ≠ desc) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 196 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 26 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
 ## `hentaifox` — ✓ (11✓ 0⚠ 0✗ 1⊘)
@@ -136,7 +135,7 @@ shows ⚠ even for a hard failure.
 
 ## `wnacg` — ⚠ (13✓ 2⚠ 0✗ 2⊘)
 
-**5/5 capabilities** · cover 28 KB (300×400) · sampled 8 · failed 0 · bytes min 20 KB / avg 28 KB / median 26 KB / max 43 KB · dims avg 300×400 (max 300×400) · aspect avg 0.75
+**5/5 capabilities** · cover 30 KB (300×400) · sampled 8 · failed 0 · bytes min 20 KB / avg 30 KB / median 26 KB / max 45 KB · dims avg 300×400 (max 300×400) · aspect avg 0.75
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
@@ -282,4 +281,4 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 3 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 
-_Updated 2026-12-11 by the nightly live audit ([`audit.ts`](audit.ts))._
+_Updated 2026-12-12 by the nightly live audit ([`audit.ts`](audit.ts))._
