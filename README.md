@@ -34,9 +34,9 @@ flaky — these sites IP-gate datacenter (CI runner) addresses even when they wo
 <!-- BRIDGE-STATUS:START -->
 | Bridge | Status | Capabilities | Avg cover | Notes |
 |---|---|---|---|---|
-| `nhentai` | ⚠ (13✓ 2⚠ 0✗ 2⊘) | 7/10 | 26 KB (500×671) | Cloudflare / IP-gated from datacenters |
-| `e-hentai` | ⚠ (12✓ 3⚠ 0✗ 1⊘) | 6/6 | 21 KB (243×327) | sad-panda / IP + cookie gated from datacenters |
-| `hitomi` | ✓ (13✓ 0⚠ 0✗) | 5/8 | 48 KB (509×582) | images need the host /img-proxy (Referer-gated), unavailable in the audit |
+| `nhentai` | ⚠ (13✓ 2⚠ 0✗ 2⊘) | 7/10 | 29 KB (500×672) | Cloudflare / IP-gated from datacenters |
+| `e-hentai` | ⚠ (12✓ 2⚠ 0✗ 1⊘) | 6/6 | 23 KB (250×292) | sad-panda / IP + cookie gated from datacenters |
+| `hitomi` | ✓ (13✓ 0⚠ 0✗) | 5/8 | 47 KB (476×613) | images need the host /img-proxy (Referer-gated), unavailable in the audit |
 | `hentaifox` | ✓ (11✓ 0⚠ 0✗ 1⊘) | 5/5 | 53 KB (250×350) | — |
 | `imhentai` | ⚠ (4✓ 5⚠ 0✗) | 5/5 | — | Cloudflare challenges the Bun/Node TLS fingerprint |
 | `hentai2read` | ⚠ (4✓ 5⚠ 0✗) | 4/4 | — | Cloudflare challenges the Bun/Node TLS fingerprint |
