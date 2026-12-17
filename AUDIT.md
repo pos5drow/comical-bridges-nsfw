@@ -7,7 +7,7 @@ shows ⚠ even for a hard failure.
 
 ## `nhentai` — ⚠ (13✓ 2⚠ 0✗ 2⊘)
 
-**7/10 capabilities** · cover 29 KB (500×672) · sampled 8 · failed 0 · bytes min 12 KB / avg 29 KB / median 25 KB / max 53 KB · dims avg 500×672 (max 500×745) · aspect avg 0.78
+**7/10 capabilities** · cover 33 KB (500×706) · sampled 8 · failed 0 · bytes min 16 KB / avg 33 KB / median 30 KB / max 53 KB · dims avg 500×706 (max 500×710) · aspect avg 0.71
 
 > Cloudflare / IP-gated from datacenters
 
@@ -28,23 +28,24 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.effect` | filters | filter "language" changed results (25→25) |
 | ✓ | `sort.options` | sort | getSortOptions returned 5 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 26 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 66 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
-## `e-hentai` — ⚠ (12✓ 2⚠ 0✗ 1⊘)
+## `e-hentai` — ⚠ (12✓ 3⚠ 0✗ 1⊘)
 
-**6/6 capabilities** · cover 23 KB (250×292) · sampled 8 · failed 0 · bytes min 10 KB / avg 23 KB / median 23 KB / max 36 KB · dims avg 250×292 (max 250×365) · aspect avg 0.97
+**6/6 capabilities** · cover 23 KB (246×332) · sampled 8 · failed 0 · bytes min 13 KB / avg 23 KB / median 25 KB / max 31 KB · dims avg 246×332 (max 250×375) · aspect avg 0.78
 
 > sad-panda / IP + cookie gated from datacenters
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
+| ⚠ | `read.details.author` | core | series details have no author |
 | ⚠ | `read.details.description` | core | series details have no description |
 | ⚠ | `read.details.genres` | core | series details have no genre tag group (kind: "genre") |
 | ⊘ | `favorites.read` | favorites | getFavorites needs credentials (none configured) — skipped: getFavorites threw: Error: [login-required:cookies] Sign in to e-hentai to see your favorites. |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 2 list(s) |
-| ✓ | `lists.items` | lists | list "popular" returned 77 item(s) |
+| ✓ | `lists.items` | lists | list "popular" returned 72 item(s) |
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
 | ✓ | `lists.cursor` | lists | single page (no nextCursor) |
 | ✓ | `search.items` | search | search returned 25 item(s) |
@@ -52,17 +53,18 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.descriptors` | filters | getFilters returned 3 filter(s) |
 | ✓ | `filters.effect` | filters | filter "category" changed results (25→25) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 3 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 215 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 195 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
-## `hitomi` — ✓ (13✓ 0⚠ 0✗)
+## `hitomi` — ⚠ (13✓ 1⚠ 0✗)
 
-**5/8 capabilities** · cover 47 KB (476×613) · sampled 8 · failed 0 · bytes min 26 KB / avg 47 KB / median 40 KB / max 111 KB · dims avg 476×613 (max 560×640) · aspect avg 0.80
+**5/8 capabilities** · cover 37 KB (524×559) · sampled 8 · failed 0 · bytes min 15 KB / avg 37 KB / median 38 KB / max 62 KB · dims avg 524×559 (max 640×640) · aspect avg 1.03
 
 > images need the host /img-proxy (Referer-gated), unavailable in the audit
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
+| ⚠ | `read.details.author` | core | series details have no author |
 | ✓ | `info.capabilities` | core | declares 8 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 12 list(s) |
 | ✓ | `lists.items` | lists | list "home-popular-today" returned 12 item(s) |
@@ -74,7 +76,7 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.effect` | filters | filter "type" changed results (24→24) |
 | ✓ | `sort.options` | sort | getSortOptions returned 7 option(s) |
 | ✓ | `sort.effect` | sort | sort "latest" reorders results (asc ≠ desc) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 59 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 5 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
 ## `hentaifox` — ✓ (11✓ 0⚠ 0✗ 1⊘)
@@ -280,4 +282,4 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 3 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 
-_Updated 2026-12-16 by the nightly live audit ([`audit.ts`](audit.ts))._
+_Updated 2026-12-17 by the nightly live audit ([`audit.ts`](audit.ts))._
