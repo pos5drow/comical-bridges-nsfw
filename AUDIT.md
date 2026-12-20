@@ -7,7 +7,7 @@ shows ⚠ even for a hard failure.
 
 ## `nhentai` — ⚠ (13✓ 2⚠ 0✗ 2⊘)
 
-**7/10 capabilities** · cover 23 KB (500×653) · sampled 8 · failed 0 · bytes min 7 KB / avg 23 KB / median 27 KB / max 30 KB · dims avg 500×653 (max 500×735) · aspect avg 0.86
+**7/10 capabilities** · cover 25 KB (500×704) · sampled 8 · failed 0 · bytes min 12 KB / avg 25 KB / median 26 KB / max 30 KB · dims avg 500×704 (max 500×709) · aspect avg 0.71
 
 > Cloudflare / IP-gated from datacenters
 
@@ -28,12 +28,12 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.effect` | filters | filter "language" changed results (25→25) |
 | ✓ | `sort.options` | sort | getSortOptions returned 5 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 60 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 95 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
 ## `e-hentai` — ⚠ (12✓ 3⚠ 0✗ 1⊘)
 
-**6/6 capabilities** · cover 24 KB (250×332) · sampled 8 · failed 0 · bytes min 11 KB / avg 24 KB / median 24 KB / max 34 KB · dims avg 250×332 (max 250×365) · aspect avg 0.79
+**6/6 capabilities** · cover 18 KB (250×334) · sampled 8 · failed 0 · bytes min 8 KB / avg 18 KB / median 18 KB / max 30 KB · dims avg 250×334 (max 250×374) · aspect avg 0.82
 
 > sad-panda / IP + cookie gated from datacenters
 
@@ -45,7 +45,7 @@ shows ⚠ even for a hard failure.
 | ⊘ | `favorites.read` | favorites | getFavorites needs credentials (none configured) — skipped: getFavorites threw: Error: [login-required:cookies] Sign in to e-hentai to see your favorites. |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 2 list(s) |
-| ✓ | `lists.items` | lists | list "popular" returned 47 item(s) |
+| ✓ | `lists.items` | lists | list "popular" returned 48 item(s) |
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
 | ✓ | `lists.cursor` | lists | single page (no nextCursor) |
 | ✓ | `search.items` | search | search returned 25 item(s) |
@@ -53,18 +53,17 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.descriptors` | filters | getFilters returned 3 filter(s) |
 | ✓ | `filters.effect` | filters | filter "category" changed results (25→25) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 3 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 348 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 1822 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
-## `hitomi` — ⚠ (13✓ 1⚠ 0✗)
+## `hitomi` — ✓ (13✓ 0⚠ 0✗)
 
-**5/8 capabilities** · cover 49 KB (537×549) · sampled 8 · failed 0 · bytes min 33 KB / avg 49 KB / median 40 KB / max 118 KB · dims avg 537×549 (max 640×640) · aspect avg 1.06
+**5/8 capabilities** · cover 53 KB (500×597) · sampled 8 · failed 0 · bytes min 23 KB / avg 53 KB / median 41 KB / max 118 KB · dims avg 500×597 (max 640×640) · aspect avg 0.90
 
 > images need the host /img-proxy (Referer-gated), unavailable in the audit
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
-| ⚠ | `read.details.description` | core | series details have no description |
 | ✓ | `info.capabilities` | core | declares 8 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 12 list(s) |
 | ✓ | `lists.items` | lists | list "home-popular-today" returned 12 item(s) |
@@ -76,7 +75,7 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.effect` | filters | filter "type" changed results (24→24) |
 | ✓ | `sort.options` | sort | getSortOptions returned 7 option(s) |
 | ✓ | `sort.effect` | sort | sort "latest" reorders results (asc ≠ desc) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 196 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 72 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
 ## `hentaifox` — ✓ (11✓ 0⚠ 0✗ 1⊘)
@@ -243,18 +242,18 @@ shows ⚠ even for a hard failure.
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
-## `schalenetwork` — ⚠ (5✓ 6⚠ 0✗)
+## `schalenetwork` — ⚠ (5✓ 4⚠ 2✗)
 
 **6/6 capabilities** · cover —
 
-> pages need a clearance token from a web check
+> flaky (tolerated): pages need a clearance token from a web check
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
-| ⚠ | `lists.threw` | lists | lists browse threw: getListItems threw: Error: Schale Network answered HTTP 502 for /books |
-| ⚠ | `search.threw` | search | getSearchResults threw: getSearchResults threw: Error: Schale Network answered HTTP 502 for /books |
-| ⚠ | `filters.effect` | filters | applying a filter threw: getSearchResults threw: Error: Schale Network answered HTTP 502 for /books |
-| ⚠ | `sort.effect` | sort | applying a sort threw: getSearchResults threw: Error: Schale Network answered HTTP 502 for /books |
+| ✗ | `search.threw` | search | getSearchResults threw: getSearchResults threw: Was there a typo in the url or port? |
+| ✗ | `sort.effect` | sort | applying a sort threw: getSearchResults threw: Was there a typo in the url or port? |
+| ⚠ | `lists.threw` | lists | lists browse threw: getListItems threw: Unable to connect. Is the computer able to access the url? |
+| ⚠ | `filters.effect` | filters | applying a filter threw: getSearchResults threw: Unable to connect. Is the computer able to access the url? |
 | ⚠ | `direct.noSample` | direct | no series id available to probe getSeriesPages |
 | ⚠ | `read.noSample` | core | no item available to sample the read path (search/lists returned nothing) |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
@@ -282,4 +281,4 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 3 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 
-_Updated 2026-12-19 by the nightly live audit ([`audit.ts`](audit.ts))._
+_Updated 2026-12-20 by the nightly live audit ([`audit.ts`](audit.ts))._
