@@ -1,12 +1,12 @@
 {
   "registryVersion": "1",
-  "updated": "2026-11-16T05:37:32.018Z",
+  "updated": "2026-12-21T14:29:00.238Z",
   "displayName": "NSFW",
   "bridges": [
     {
       "id": "pos5drow.e-hentai",
       "name": "E-Hentai",
-      "version": "0.5.9",
+      "version": "0.5.10",
       "contractVersion": "2.1.0",
       "languages": [
         "multi"
@@ -20,8 +20,8 @@
         "direct",
         "favorites"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.e-hentai/0.5.9/bridge.js",
-      "sha256": "ff7305005edd8739fff967e985aea393ea6dbcb305a3f4dd96be10a0dd39a6e7",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.e-hentai/0.5.10/bridge.js",
+      "sha256": "e28055165cd95a55c612107214f4a7d6177ba82615f5aeef2b007378a9ed75e3",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/e-hentai.png",
       "assetProxy": {
         "hosts": [
@@ -58,12 +58,12 @@
         "e-hentai.org",
         "exhentai.org"
       ],
-      "signature": "rT-6sgPry_ehaDHCr2-QD9Qr4VHo-08mTRn8hWHgLJsPyAcdGw3NzglGLJbV47QJcKLNbZm0NG6EXU2GnQ6RDg"
+      "signature": "RGq0ByXxvgVyroefvGB2BQNlBDs91NVXHs9ocy6BuekWP_qkb14uTTZv0JAG8wwSTveIYfDyjE0ieR3RbZOtCw"
     },
     {
       "id": "pos5drow.hdoujin",
       "name": "HDoujin",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "contractVersion": "2.1.0",
       "languages": [
         "multi"
@@ -77,8 +77,8 @@
         "settings",
         "direct"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.hdoujin/0.1.4/bridge.js",
-      "sha256": "d47eedf1d0f316eb0e94d487d11a211b429443e6e57696e75b83a27b7f8409b6",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.hdoujin/0.1.5/bridge.js",
+      "sha256": "17c5b42f93e40b843815e2189888e02b1614a3d6e148f5da01ebdc8bc31e1210",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/hdoujin.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -97,12 +97,12 @@
       "linkHosts": [
         "hdoujin.org"
       ],
-      "signature": "fSSbFBEa1qk_xgQlTbhDNa9dudB2KqLJ_U-Vs6p3AS96-U2XBPVXHoC-In6BmMPpVfEiiWd597WoQ2xXD0AFAQ"
+      "signature": "E0rw-8xPwX3jweTY4fAqmSu3KdCrC-0w5KYsxxCGWs1XTZuwsf9pqUa9py6iuNikbmKklGZ4e5gtcoo0RYFkAg"
     },
     {
       "id": "pos5drow.hentai2read",
       "name": "Hentai2Read",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "contractVersion": "2.1.0",
       "languages": [
         "en"
@@ -114,8 +114,8 @@
         "filters",
         "sort"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.hentai2read/0.1.6/bridge.js",
-      "sha256": "8132c5385658c45e3e54cb9f792e012b363f806492d166752436610c1b83b503",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.hentai2read/0.1.7/bridge.js",
+      "sha256": "8f9fe26297bf248bad55517d6fe9835e963f45c21a0ec9ae2a41c6c4d0ca214c",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/hentai2read.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -125,12 +125,12 @@
       "linkHosts": [
         "hentai2read.com"
       ],
-      "signature": "pDU4kbc61n8Phyudq1IdI-PMOXmeRoJWCMW4dytTkr6zwQFdMs3wj5lYkquadvJAsh3PiPpiGsi3iQNz23l9CQ"
+      "signature": "K09rCVZSkx8pu729aackO7Am8uUDtBqN42UncUnfMwyK3L3MKjzxA2Bbxgkkh631-GKdO0MPnkUw2HixjjRcAw"
     },
     {
       "id": "pos5drow.hentaifox",
       "name": "HentaiFox",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "contractVersion": "2.1.0",
       "languages": [
         "multi"
@@ -143,8 +143,8 @@
         "settings",
         "direct"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.hentaifox/0.1.5/bridge.js",
-      "sha256": "91f5c916d7beeca0de75b9967c3cbe4eaf544d532525dc161fac33d16e150678",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.hentaifox/0.1.6/bridge.js",
+      "sha256": "1708d09ca10bca1533c543134d3ed857514461cda72a492cc58fb7d0a7a019e5",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/hentaifox.png",
       "assetRateLimit": {
         "maxConcurrent": 4,
@@ -153,12 +153,12 @@
       "linkHosts": [
         "hentaifox.com"
       ],
-      "signature": "AQET70N4NF-nNnNN6SLppec_rOmsWD-Yx2if8Z7q6jONXWBSgX7lWZbGmbCb7BiFktX53C79z2TzTgC7dATWBQ"
+      "signature": "O10givGkxbSMbIAUrV2JhUj5IfB6EFw0ZNcX02Sm5TrrBErBDWPcSDZLi7eebDQm4K4OsMDuii-WQmSgP4YnDg"
     },
     {
       "id": "pos5drow.hitomi",
       "name": "Hitomi.la",
-      "version": "0.6.5",
+      "version": "0.6.6",
       "contractVersion": "2.1.0",
       "languages": [
         "multi"
@@ -174,8 +174,8 @@
         "exclude-tags",
         "resolve-tags"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.hitomi/0.6.5/bridge.js",
-      "sha256": "09e3f9cce3f561a7bd116c16b5015a0fbfe7bf9b7585f16e56574cefadaa1c3d",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.hitomi/0.6.6/bridge.js",
+      "sha256": "91e420eaf1e8329fa641c9d918e7114d955e092650134c84be1676fe63c63a4c",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/hitomi.png",
       "assetProxy": {
         "hosts": [
@@ -209,12 +209,12 @@
       "linkHosts": [
         "hitomi.la"
       ],
-      "signature": "IOLSBrUrkaMWYNSPPBu8hG51xIq54GEy9WZQVOgY9-WD5c2aoCcQYOWIhOHFQBP8pRnCvY_c8Ff8rX3PppZOBA"
+      "signature": "Kl05HG-8qT7M5PDcfAC5Kok3_-bq8PyMQzoF_oGPaZk7nfD4yQs8CBTiJMNxHF6xh-X1OcRkptv5A9Zq8JvEBQ"
     },
     {
       "id": "pos5drow.imhentai",
       "name": "IMHentai",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "contractVersion": "2.1.0",
       "languages": [
         "multi"
@@ -227,8 +227,8 @@
         "settings",
         "direct"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.imhentai/0.1.5/bridge.js",
-      "sha256": "13035411b446370ad9dcfbd970de0d25e8a2d224eabc2789287946afeb144dc4",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.imhentai/0.1.6/bridge.js",
+      "sha256": "c64893a69b9b2d8fa0edff1243601b061a3658c8f67e6e3f83ae695a0be8b426",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/imhentai.png",
       "assetRateLimit": {
         "maxConcurrent": 4,
@@ -237,13 +237,13 @@
       "linkHosts": [
         "imhentai.xxx"
       ],
-      "signature": "eeih5-iXQAAkZtzMuwGwwatpmq2Zt6wL7LxvkMku2Ov1i3CrJstJrLYkqS5rL8Yz_aJYhLcKVuO0NzG1MrZCAw"
+      "signature": "gq7D1TQfCTg-0Vx3hY-oP2ZSfDWQXT1PM1j6GSpeao1N2CxoZukKI-OxkcK2yvQXWtAF4wkF0pSoeyQccaRGCw"
     },
     {
       "id": "pos5drow.jmcomic",
       "name": "禁漫天堂 (JMComic)",
-      "version": "0.1.4",
-      "contractVersion": "2.1.0",
+      "version": "0.1.5",
+      "contractVersion": "2.2.0",
       "languages": [
         "zh"
       ],
@@ -254,8 +254,8 @@
         "sort",
         "settings"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.jmcomic/0.1.4/bridge.js",
-      "sha256": "d3dd2dcb2ea02ecd6efe5e9ef42eeaff7746fffd9bdfa9dae606d588e7cf5cd0",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.jmcomic/0.1.5/bridge.js",
+      "sha256": "3f060b97380fd487fb36922650f727f3d2fcee173a17a87bedc5a2473b8c892f",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/jmcomic.png",
       "assetRateLimit": {
         "maxConcurrent": 4,
@@ -268,9 +268,7 @@
           "jmcomic-zzz.one",
           "jmcomic-zzz.org"
         ],
-        "process": {
-          "layout": true
-        }
+        "process": {}
       },
       "linkHosts": [
         "18comic.ink",
@@ -278,11 +276,41 @@
         "jmcomic-zzz.one",
         "jmcomic-zzz.org"
       ],
-      "signature": "1A4vgzXSH7qg6ckatOpllTTaSDiwzzLwhuRP_XeJuq4gSH17iU5He1IE-mQvpmJ_alz2pIf7Kdy2AUal-d7-Bg"
+      "signature": "SM32uIQvryu6aH1rCc0ggjCXE4MLFhamuctLFJ3DGnLYV7AN3EHNXyf0jLoQKiNzQ7-KYYrqrp3e8ctWLB_bAg"
     },
     {
       "id": "pos5drow.kemono",
       "name": "Kemono",
+      "version": "0.1.5",
+      "contractVersion": "2.1.0",
+      "languages": [
+        "multi"
+      ],
+      "nsfw": true,
+      "capabilities": [
+        "lists",
+        "search",
+        "filters",
+        "sort",
+        "settings"
+      ],
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.kemono/0.1.5/bridge.js",
+      "sha256": "2db1aecb4c80edecbde3b7821fc8e50e73ceb33e5392ae50636343795b3ed450",
+      "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/kemono.png",
+      "cardSubtitles": true,
+      "assetRateLimit": {
+        "maxConcurrent": 4,
+        "minIntervalMs": 100
+      },
+      "linkHosts": [
+        "kemono.cr",
+        "kemono.su"
+      ],
+      "signature": "sgBq3sZN0D4ax0R1slKmUMgZ6J4funsVl_IhANh9uM8whKginpP2xa30My12OTSkK40jIXpcNmirfaVAcptNDg"
+    },
+    {
+      "id": "pos5drow.myreadingmanga",
+      "name": "MyReadingManga",
       "version": "0.1.4",
       "contractVersion": "2.1.0",
       "languages": [
@@ -296,38 +324,8 @@
         "sort",
         "settings"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.kemono/0.1.4/bridge.js",
-      "sha256": "4b3025c12a829789a7e7fcc82bf8ae281641caf40c41ecd71a5299b9cca0d0e4",
-      "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/kemono.png",
-      "cardSubtitles": true,
-      "assetRateLimit": {
-        "maxConcurrent": 4,
-        "minIntervalMs": 100
-      },
-      "linkHosts": [
-        "kemono.cr",
-        "kemono.su"
-      ],
-      "signature": "bJdOb5OyleSa_iwx-aKGt4OpGobQx_Cs-WE61KaiFN2iJrUh-LTGxK-dLBV2t8rUd56sduu5ESbSBq-NJAv1DQ"
-    },
-    {
-      "id": "pos5drow.myreadingmanga",
-      "name": "MyReadingManga",
-      "version": "0.1.3",
-      "contractVersion": "2.1.0",
-      "languages": [
-        "multi"
-      ],
-      "nsfw": true,
-      "capabilities": [
-        "lists",
-        "search",
-        "filters",
-        "sort",
-        "settings"
-      ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.myreadingmanga/0.1.3/bridge.js",
-      "sha256": "3bc12c84f5f0e2da688ae500a0e83922db424e133af67d03a3cb2848843d6e18",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.myreadingmanga/0.1.4/bridge.js",
+      "sha256": "d1c34775297d5797e865638183a29fadc5027e695cca2aa6aa487c17246c2358",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/myreadingmanga.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -345,12 +343,12 @@
       "linkHosts": [
         "myreadingmanga.info"
       ],
-      "signature": "LhdlEk-t4X0vYjtVVX65RqVmdCixe_CNlXcM6taFCRy_i-M2EodtTg5njNFd6Q_nze-6CDPAs6lEHwxFw0e2CQ"
+      "signature": "qCyJG3TqkiMXT7SqipjpMbJ26zGuUv_RRGCyLWONw19X4kQFRD3AGYx4JgjP4hDK2VM3EsK6Jz6R8rreF6txCg"
     },
     {
       "id": "pos5drow.nhentai",
       "name": "nhentai",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "contractVersion": "2.1.0",
       "languages": [
         "multi"
@@ -368,8 +366,8 @@
         "resolve-tags",
         "related-series"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.nhentai/0.3.5/bridge.js",
-      "sha256": "7e1c28c66d4f1e5ac63cb8089b5fc182238090a89fb377a4c20c003379567c61",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.nhentai/0.3.6/bridge.js",
+      "sha256": "c5033a8ad868a35beacc456a29b220712acc3c7f7058a2645493498aceaa6566",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/nhentai.png",
       "assetRateLimit": {
         "maxConcurrent": 3,
@@ -378,12 +376,12 @@
       "linkHosts": [
         "nhentai.net"
       ],
-      "signature": "6JLWOzGnPf4k1iB6fDWrjUHrcMXy-nbsMQO3xg6AL8_maxzZ1e0DjoPeZT2CHO9QO8wFGmtu_U39CC3l3QdnCw"
+      "signature": "wL5trTfuOG_HPGREQwKq9cvptUWg04YYWdRMIkMhZWFxOxGGnmwnFUFeTa74EiiNpJv5hF-etdC71cVFJNynDw"
     },
     {
       "id": "pos5drow.pawchive",
       "name": "Pawchive",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "contractVersion": "2.1.0",
       "languages": [
         "multi"
@@ -396,8 +394,8 @@
         "sort",
         "settings"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.pawchive/0.1.4/bridge.js",
-      "sha256": "eefe7ab752600b14da29e3a1905af1ff62ec7a1104badf42b2a54fc67635da8a",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.pawchive/0.1.5/bridge.js",
+      "sha256": "2e46b68c3eff786993af377a45cb4ddc4d9b50d952689be7dfcda229e9b4f80f",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/pawchive.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -408,12 +406,12 @@
         "pawchive.pw",
         "pawchive.st"
       ],
-      "signature": "42RGG9DzK5cW_yhpIcyzhJlAkTwPAzONilkfzpPdMoG84eltQ0DhZxqgy9s_ifKdidRyYXca4I_u8rYZ9WyiDg"
+      "signature": "-yc4PPDCpfRBPFipxSMfdWFq01j4JOGmfdd6zwROVaqgU4WciTcFPcqsGrGgB2Z_jcWIh44bUjcIKHSe9KeuAQ"
     },
     {
       "id": "pos5drow.schalenetwork",
       "name": "Schale Network",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "contractVersion": "2.1.0",
       "languages": [
         "multi"
@@ -427,8 +425,8 @@
         "settings",
         "direct"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.schalenetwork/0.1.4/bridge.js",
-      "sha256": "3f836accb12ddfd2fe2a5dd5fbf82fed812d2d59a9ce8d4a543ae6f018d3f39c",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.schalenetwork/0.1.5/bridge.js",
+      "sha256": "2ca0a0496dbd2ddb6a0b20faffc5d7c370c9e0916b0fd4d42a589966731bf7b2",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/schalenetwork.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -447,12 +445,12 @@
       "linkHosts": [
         "niyaniya.moe"
       ],
-      "signature": "xoKSky6bTWLBU7uJ_sZH_dcak-BXfL7u2mWJH-04TIXGO7ImfLQ650TyLXjI9KRWBCRYuePidW4y8VWurbaoBQ"
+      "signature": "QOLLtRC9PGywaeiabbJvmNw9iOs92AhjG-gcyDZ34trZzOiqpw9YUubYCDEvr2Rk9eJnb7gjyGnkBxmzc1NRCQ"
     },
     {
       "id": "pos5drow.wnacg",
       "name": "紳士漫畫 (wnacg)",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "contractVersion": "2.1.0",
       "languages": [
         "zh"
@@ -465,8 +463,8 @@
         "sort",
         "settings"
       ],
-      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.wnacg/0.1.4/bridge.js",
-      "sha256": "21ab79977713ca648f3d70d0069208eab0f09d16abdda839f77ec0cbc62ada88",
+      "url": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/bridges/pos5drow.wnacg/0.1.5/bridge.js",
+      "sha256": "22bbe182822d48d7c4901de71f562541c791e0e8b7d33744f1fe740b34847fff",
       "iconUrl": "https://raw.githubusercontent.com/pos5drow/comical-bridges-nsfw/main/icons/wnacg.png",
       "cardSubtitles": true,
       "assetRateLimit": {
@@ -478,7 +476,7 @@
         "wnacg.site",
         "wnacg.com"
       ],
-      "signature": "rDYghvkQpZLpsFwOPYc7cwnm3ezmtVW9ONM6cSKsjcNpW6xAOsEHMjBUon7FJr7k8bkX9NJmrYcvgN3A0UaNAw"
+      "signature": "Io5RJSi4g2uPkTSGYNVY2jDp86t5yCAM0aS8rXCj7QmoWEWdwBeSsKlu088H_AJsy3U_Q-JF6VMVpwIw9JTOBA"
     }
   ],
   "publicKey": "_w_wfsGg94fRKmD6kq4mIHQYReFo7qPcZ9IMwhy0L24",
