@@ -82,13 +82,16 @@ describe("albums", () => {
       ["https://cdn-msp.18comic.ink/media/photos/1490833/00002.webp", String(stripCount(1490833, "00002"))],
       ["https://cdn-msp.18comic.ink/media/photos/1490833/00003.webp", String(stripCount(1490833, "00003"))],
     ]);
-    const layout = await bridge.layoutPageImage!({ url: pages[0]!.imageUrl, width: 874, height: 1596, headers: {}, context: { strips: "2" } });
+    const out = await bridge.processPageImage!({ url: pages[0]!.imageUrl, width: 874, height: 1596, headers: {}, context: { strips: "2" } });
+    expect(out!.bytes).toBeUndefined();
     // 1596 / 2 = 798: the bottom strip goes on top.
-    expect(layout!.ops).toEqual([
+    expect(out!.layout!.ops).toEqual([
       { op: "copy", src: { x: 0, y: 798, w: 874, h: 798 }, dst: { x: 0, y: 0, w: 874, h: 798 } },
       { op: "copy", src: { x: 0, y: 0, w: 874, h: 798 }, dst: { x: 0, y: 798, w: 874, h: 798 } },
     ]);
-    expect(await bridge.layoutPageImage!({ url: "x", width: 10, height: 10, headers: {}, context: {} })).toBeNull();
+    expect(await bridge.processPageImage!({ url: "x", width: 10, height: 10, headers: {}, context: {} })).toBeNull();
+    // An image whose size couldn't be read has nothing to lay out.
+    expect(await bridge.processPageImage!({ url: "x", headers: {}, context: { strips: "2" } })).toBeNull();
   });
 });
 

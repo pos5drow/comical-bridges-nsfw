@@ -7,7 +7,7 @@
  *
  * Pages of albums from `scramble_id` (220980) on are cut into horizontal strips stored bottom-up;
  * how many strips comes from the last hex digit of md5(aid + file name). The count rides in
- * `Page.process.context` and `layoutPageImage` reverses the strips (`stripLayout`). GIFs aren't cut.
+ * `Page.process.context` and `processPageImage` reverses the strips (`stripLayout`). GIFs aren't cut.
  *
  * Series and chapter ids are album/photo ids. Covers and pages load without a Referer.
  */
@@ -20,8 +20,8 @@ import {
   type LinkTarget,
   type ListRequest,
   type Page,
-  type PageImageLayout,
-  type PageImageLayoutRequest,
+  type PageImageRequest,
+  type PageImageResult,
   type PagedResults,
   type SearchRequest,
   type SeriesEntry,
@@ -78,8 +78,8 @@ class JmComicBridge extends BridgeBase {
   readonly info: BridgeInfo = {
     id: "pos5drow.jmcomic",
     name: "禁漫天堂 (JMComic)",
-    version: "0.1.4",
-    contractVersion: "2.1.0",
+    version: "0.1.5",
+    contractVersion: "2.2.0",
     languages: ["zh"],
     nsfw: true,
     capabilities: ["lists", "search", "sort", "settings"],
@@ -87,7 +87,7 @@ class JmComicBridge extends BridgeBase {
     rateLimit: { maxConcurrent: 2, minIntervalMs: 500 },
     assetRateLimit: { maxConcurrent: 4, minIntervalMs: 100 },
     // No headers: covers and uncut pages load directly; cut pages are routed for their layout.
-    images: { hosts: HOSTS, process: { layout: true } },
+    images: { hosts: HOSTS, process: {} },
     linkHosts: HOSTS,
   };
 
@@ -263,10 +263,10 @@ class JmComicBridge extends BridgeBase {
   }
 
   /** Cut pages are stored with their strips bottom-up; put them back in order. */
-  async layoutPageImage(req: PageImageLayoutRequest): Promise<PageImageLayout | null> {
-    const n = Number(req.context?.["strips"]);
-    if (!Number.isInteger(n) || n < 2 || n > 64) return null;
-    return stripLayout(req.width, req.height, Array.from({ length: n }, (_, i) => n - 1 - i));
+  async processPageImage(req: PageImageRequest): Promise<PageImageResult | null> {
+    const n = Number(req.context["strips"]);
+    if (!req.width || !req.height || !Number.isInteger(n) || n < 2 || n > 64) return null;
+    return { layout: stripLayout(req.width, req.height, Array.from({ length: n }, (_, i) => n - 1 - i)) };
   }
 
   // ── Links ───────────────────────────────────────────────────────────────────

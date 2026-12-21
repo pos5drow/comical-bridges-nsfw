@@ -5,11 +5,11 @@
     "": {
       "name": "comical-bridges-nsfw",
       "dependencies": {
-        "comical-bridge-kit": "github:pos5drow/comical-bridge-kit#8942182056498438887efbe2b16281e3733c1251",
+        "comical-bridge-kit": "github:pos5drow/comical-bridge-kit#35782f4d0556f52bfb14c90c1c48f3968df694df",
       },
     },
   },
   "packages": {
-    "comical-bridge-kit": ["comical-bridge-kit@github:pos5drow/comical-bridge-kit#8942182", {}, "pos5drow-comical-bridge-kit-8942182", "sha512-5Y7XFXA3Gvn2g6JIYbbaSNaR3NGttlxvnc04bpW9nl2Fwles1thci9WR5RSmi1Io1Lv7sAqUqSiSEyMWHV9MUQ=="],
+    "comical-bridge-kit": ["comical-bridge-kit@github:pos5drow/comical-bridge-kit#35782f4", {}, "pos5drow-comical-bridge-kit-35782f4", "sha512-2ydwUHjqceZjVg65hZ8jIewAjantdD5rvvfC8GTdiHMm0BOHGhp7FvA61gzoYaqp/VRK8AhCUSSwhaopinBO7Q=="],
   }
 }

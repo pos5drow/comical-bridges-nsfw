@@ -11,6 +11,6 @@
     "typecheck": "../comical/node_modules/.bin/tsc --noEmit -p ."
   },
   "dependencies": {
-    "comical-bridge-kit": "github:pos5drow/comical-bridge-kit#8942182056498438887efbe2b16281e3733c1251"
+    "comical-bridge-kit": "github:pos5drow/comical-bridge-kit#35782f4d0556f52bfb14c90c1c48f3968df694df"
   }
 }
