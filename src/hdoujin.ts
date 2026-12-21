@@ -8,7 +8,7 @@ import { schaleSite } from "./engines/schale";
 export default schaleSite({
   id: "hdoujin",
   name: "HDoujin",
-  version: "0.1.4",
+  version: "0.1.5",
   site: "https://hdoujin.org",
   apiDomain: "hdoujin.org",
   languages: [

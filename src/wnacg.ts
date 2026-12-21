@@ -69,7 +69,7 @@ class WnacgBridge extends BridgeBase {
   readonly info: BridgeInfo = {
     id: "pos5drow.wnacg",
     name: "紳士漫畫 (wnacg)",
-    version: "0.1.4",
+    version: "0.1.5",
     contractVersion: "2.1.0",
     languages: ["zh"],
     nsfw: true,
