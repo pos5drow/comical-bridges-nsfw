@@ -7,7 +7,7 @@ shows ⚠ even for a hard failure.
 
 ## `nhentai` — ⚠ (13✓ 2⚠ 0✗ 2⊘)
 
-**7/10 capabilities** · cover 26 KB (500×666) · sampled 8 · failed 0 · bytes min 17 KB / avg 26 KB / median 24 KB / max 40 KB · dims avg 500×666 (max 500×729) · aspect avg 0.79
+**7/10 capabilities** · cover 32 KB (500×688) · sampled 8 · failed 0 · bytes min 14 KB / avg 32 KB / median 29 KB / max 55 KB · dims avg 500×688 (max 500×875) · aspect avg 0.77
 
 > Cloudflare / IP-gated from datacenters
 
@@ -23,17 +23,17 @@ shows ⚠ even for a hard failure.
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
 | ✓ | `lists.cursor` | lists | single page (no nextCursor) |
 | ✓ | `search.items` | search | search returned 25 item(s) |
-| ✓ | `search.cursor` | search | nextCursor advanced to 23 further item(s) |
+| ✓ | `search.cursor` | search | nextCursor advanced to 25 further item(s) |
 | ✓ | `filters.descriptors` | filters | getFilters returned 4 filter(s) |
 | ✓ | `filters.effect` | filters | filter "language" changed results (25→25) |
 | ✓ | `sort.options` | sort | getSortOptions returned 5 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 30 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 28 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
 ## `e-hentai` — ⚠ (12✓ 3⚠ 0✗ 1⊘)
 
-**6/6 capabilities** · cover 22 KB (250×331) · sampled 8 · failed 0 · bytes min 13 KB / avg 22 KB / median 21 KB / max 32 KB · dims avg 250×331 (max 250×375) · aspect avg 0.79
+**6/6 capabilities** · cover 19 KB (250×325) · sampled 8 · failed 0 · bytes min 9 KB / avg 19 KB / median 21 KB / max 26 KB · dims avg 250×325 (max 250×375) · aspect avg 0.81
 
 > sad-panda / IP + cookie gated from datacenters
 
@@ -45,7 +45,7 @@ shows ⚠ even for a hard failure.
 | ⊘ | `favorites.read` | favorites | getFavorites needs credentials (none configured) — skipped: getFavorites threw: Error: [login-required:cookies] Sign in to e-hentai to see your favorites. |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 2 list(s) |
-| ✓ | `lists.items` | lists | list "popular" returned 38 item(s) |
+| ✓ | `lists.items` | lists | list "popular" returned 57 item(s) |
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
 | ✓ | `lists.cursor` | lists | single page (no nextCursor) |
 | ✓ | `search.items` | search | search returned 25 item(s) |
@@ -53,12 +53,12 @@ shows ⚠ even for a hard failure.
 | ✓ | `filters.descriptors` | filters | getFilters returned 3 filter(s) |
 | ✓ | `filters.effect` | filters | filter "category" changed results (25→25) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 3 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 1754 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 595 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
 ## `hitomi` — ⚠ (13✓ 1⚠ 0✗)
 
-**5/8 capabilities** · cover 44 KB (449×640) · sampled 8 · failed 0 · bytes min 29 KB / avg 44 KB / median 39 KB / max 89 KB · dims avg 449×640 (max 454×640) · aspect avg 0.70
+**5/8 capabilities** · cover 52 KB (523×562) · sampled 8 · failed 0 · bytes min 22 KB / avg 52 KB / median 33 KB / max 173 KB · dims avg 523×562 (max 640×640) · aspect avg 1.01
 
 > images need the host /img-proxy (Referer-gated), unavailable in the audit
 
@@ -175,7 +175,7 @@ shows ⚠ even for a hard failure.
 
 ## `kemono` — ⚠ (15✓ 1⚠ 0✗)
 
-**5/5 capabilities** · cover 4 KB (160×160) · sampled 8 · failed 0 · bytes min 0 KB / avg 4 KB / median 4 KB / max 5 KB · dims avg 160×160 (max 160×160) · aspect avg 1.00
+**5/5 capabilities** · cover 4 KB (160×160) · sampled 8 · failed 0 · bytes min 1 KB / avg 4 KB / median 4 KB / max 6 KB · dims avg 160×160 (max 160×160) · aspect avg 1.00
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
@@ -217,8 +217,8 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.effect` | sort | sort "popular" reorders results (asc ≠ desc) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 2 descriptor(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
-| ✓ | `read.chapters` | core | got 92 ordered, uniquely-identified chapter(s) |
-| ✓ | `read.pages` | core | got 2 page(s) |
+| ✓ | `read.chapters` | core | got 93 ordered, uniquely-identified chapter(s) |
+| ✓ | `read.pages` | core | got 1 page(s) |
 
 ## `hdoujin` — ⚠ (5✓ 2⚠ 4✗)
 
@@ -279,4 +279,4 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 3 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 
-_Updated 2026-12-26 by the nightly live audit ([`audit.ts`](audit.ts))._
+_Updated 2026-12-27 by the nightly live audit ([`audit.ts`](audit.ts))._
