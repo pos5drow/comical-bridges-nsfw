@@ -34,21 +34,21 @@ flaky — these sites IP-gate datacenter (CI runner) addresses even when they wo
 <!-- BRIDGE-STATUS:START -->
 | Bridge | Status | Capabilities | Avg cover | Notes |
 |---|---|---|---|---|
-| `nhentai` | ⚠ (13✓ 2⚠ 0✗ 2⊘) | 7/10 | 25 KB (500×663) | Cloudflare / IP-gated from datacenters |
-| `e-hentai` | ⚠ (12✓ 3⚠ 0✗ 1⊘) | 6/6 | 26 KB (250×343) | sad-panda / IP + cookie gated from datacenters |
-| `hitomi` | ⚠ (13✓ 2⚠ 0✗) | 5/8 | 46 KB (478×620) | images need the host /img-proxy (Referer-gated), unavailable in the audit |
+| `nhentai` | ⚠ (13✓ 2⚠ 0✗ 2⊘) | 7/10 | 26 KB (500×705) | Cloudflare / IP-gated from datacenters |
+| `e-hentai` | ⚠ (11✓ 3⚠ 1✗ 1⊘) | 6/6 | 21 KB (250×292) | flaky (tolerated): sad-panda / IP + cookie gated from datacenters |
+| `hitomi` | ⚠ (13✓ 2⚠ 0✗) | 5/8 | 48 KB (501×610) | images need the host /img-proxy (Referer-gated), unavailable in the audit |
 | `hentaifox` | ✓ (11✓ 0⚠ 0✗ 1⊘) | 5/5 | 53 KB (250×350) | — |
 | `imhentai` | ⚠ (4✓ 5⚠ 0✗) | 5/5 | — | Cloudflare challenges the Bun/Node TLS fingerprint |
 | `hentai2read` | ⚠ (4✓ 5⚠ 0✗) | 4/4 | — | Cloudflare challenges the Bun/Node TLS fingerprint |
-| `wnacg` | ⚠ (13✓ 2⚠ 0✗ 2⊘) | 5/5 | 25 KB (300×400) | — |
+| `wnacg` | ⚠ (13✓ 2⚠ 0✗ 2⊘) | 5/5 | 26 KB (300×400) | — |
 | `jmcomic` | ⚠ (4✓ 4⚠ 0✗) | 4/4 | — | — |
 | `kemono` | ⚠ (15✓ 1⚠ 0✗) | 5/5 | 4 KB (160×160) | — |
 | `pawchive` | ⚠ (15✓ 2⚠ 0✗) | 5/5 | 28 KB (272×272) | — |
-| `hdoujin` | ⚠ (5✓ 2⚠ 4✗) | 6/6 | — | flaky (tolerated): pages need a clearance token from a web check |
+| `hdoujin` | ⚠ (5✓ 4⚠ 2✗) | 6/6 | — | flaky (tolerated): pages need a clearance token from a web check |
 | `schalenetwork` | ⚠ (5✓ 4⚠ 2✗) | 6/6 | — | flaky (tolerated): pages need a clearance token from a web check |
 | `myreadingmanga` | ⚠ (5✓ 5⚠ 0✗) | 5/5 | — | Cloudflare check needs a browser |
 
-_Updated 2026-12-31 by the nightly live audit ([`audit.ts`](audit.ts))._
+_Updated 2027-01-01 by the nightly live audit ([`audit.ts`](audit.ts))._
 <!-- BRIDGE-STATUS:END -->
 
 ## Develop

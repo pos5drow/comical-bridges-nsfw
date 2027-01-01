@@ -7,7 +7,7 @@ shows ⚠ even for a hard failure.
 
 ## `nhentai` — ⚠ (13✓ 2⚠ 0✗ 2⊘)
 
-**7/10 capabilities** · cover 25 KB (500×663) · sampled 8 · failed 0 · bytes min 21 KB / avg 25 KB / median 24 KB / max 31 KB · dims avg 500×663 (max 500×707) · aspect avg 0.79
+**7/10 capabilities** · cover 26 KB (500×705) · sampled 8 · failed 0 · bytes min 14 KB / avg 26 KB / median 24 KB / max 52 KB · dims avg 500×705 (max 500×707) · aspect avg 0.71
 
 > Cloudflare / IP-gated from datacenters
 
@@ -23,42 +23,42 @@ shows ⚠ even for a hard failure.
 | ✓ | `lists.idStability` | lists | list item ids are stable across calls |
 | ✓ | `lists.cursor` | lists | single page (no nextCursor) |
 | ✓ | `search.items` | search | search returned 25 item(s) |
-| ✓ | `search.cursor` | search | nextCursor advanced to 25 further item(s) |
+| ✓ | `search.cursor` | search | nextCursor advanced to 23 further item(s) |
 | ✓ | `filters.descriptors` | filters | getFilters returned 4 filter(s) |
-| ✓ | `filters.effect` | filters | filter "language" changed results (25→25) |
+| ✓ | `filters.effect` | filters | filter "language" changed results (25→23) |
 | ✓ | `sort.options` | sort | getSortOptions returned 5 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 379 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 54 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
-## `e-hentai` — ⚠ (12✓ 3⚠ 0✗ 1⊘)
+## `e-hentai` — ⚠ (11✓ 3⚠ 1✗ 1⊘)
 
-**6/6 capabilities** · cover 26 KB (250×343) · sampled 8 · failed 0 · bytes min 18 KB / avg 26 KB / median 26 KB / max 33 KB · dims avg 250×343 (max 250×375) · aspect avg 0.74
+**6/6 capabilities** · cover 21 KB (250×292) · sampled 8 · failed 0 · bytes min 8 KB / avg 21 KB / median 22 KB / max 35 KB · dims avg 250×292 (max 250×365) · aspect avg 0.96
 
-> sad-panda / IP + cookie gated from datacenters
+> flaky (tolerated): sad-panda / IP + cookie gated from datacenters
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
+| ✗ | `lists.idStability` | lists | list "popular" item ids are not stable across identical calls |
 | ⚠ | `read.details.author` | core | series details have no author |
 | ⚠ | `read.details.description` | core | series details have no description |
 | ⚠ | `read.details.genres` | core | series details have no genre tag group (kind: "genre") |
 | ⊘ | `favorites.read` | favorites | getFavorites needs credentials (none configured) — skipped: getFavorites threw: Error: [login-required:cookies] Sign in to e-hentai to see your favorites. |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
 | ✓ | `lists.catalog` | lists | getLists returned 2 list(s) |
-| ✓ | `lists.items` | lists | list "popular" returned 55 item(s) |
-| ✓ | `lists.idStability` | lists | list item ids are stable across calls |
+| ✓ | `lists.items` | lists | list "popular" returned 64 item(s) |
 | ✓ | `lists.cursor` | lists | single page (no nextCursor) |
 | ✓ | `search.items` | search | search returned 25 item(s) |
 | ✓ | `search.cursor` | search | nextCursor advanced to 25 further item(s) |
 | ✓ | `filters.descriptors` | filters | getFilters returned 3 filter(s) |
 | ✓ | `filters.effect` | filters | filter "category" changed results (25→25) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 3 descriptor(s) |
-| ✓ | `direct.pages` | direct | getSeriesPages returned 2000 page(s) |
+| ✓ | `direct.pages` | direct | getSeriesPages returned 1961 page(s) |
 | ✓ | `read.detailsRoundTrip` | core | details round-trip the sampled id |
 
 ## `hitomi` — ⚠ (13✓ 2⚠ 0✗)
 
-**5/8 capabilities** · cover 46 KB (478×620) · sampled 8 · failed 0 · bytes min 27 KB / avg 46 KB / median 39 KB / max 92 KB · dims avg 478×620 (max 640×640) · aspect avg 0.79
+**5/8 capabilities** · cover 48 KB (501×610) · sampled 8 · failed 0 · bytes min 23 KB / avg 48 KB / median 47 KB / max 94 KB · dims avg 501×610 (max 640×640) · aspect avg 0.84
 
 > images need the host /img-proxy (Referer-gated), unavailable in the audit
 
@@ -137,7 +137,7 @@ shows ⚠ even for a hard failure.
 
 ## `wnacg` — ⚠ (13✓ 2⚠ 0✗ 2⊘)
 
-**5/5 capabilities** · cover 25 KB (300×400) · sampled 8 · failed 0 · bytes min 16 KB / avg 25 KB / median 21 KB / max 39 KB · dims avg 300×400 (max 300×400) · aspect avg 0.75
+**5/5 capabilities** · cover 26 KB (300×400) · sampled 8 · failed 0 · bytes min 16 KB / avg 26 KB / median 21 KB / max 39 KB · dims avg 300×400 (max 300×400) · aspect avg 0.75
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
@@ -221,7 +221,7 @@ shows ⚠ even for a hard failure.
 | ✓ | `read.chapters` | core | got 93 ordered, uniquely-identified chapter(s) |
 | ✓ | `read.pages` | core | got 1 page(s) |
 
-## `hdoujin` — ⚠ (5✓ 2⚠ 4✗)
+## `hdoujin` — ⚠ (5✓ 4⚠ 2✗)
 
 **6/6 capabilities** · cover —
 
@@ -229,10 +229,10 @@ shows ⚠ even for a hard failure.
 
 | Result | Check | Capability | Detail |
 |:--:|---|---|---|
-| ✗ | `lists.threw` | lists | lists browse threw: getListItems threw: Error: HDoujin answered HTTP 522 for /books |
-| ✗ | `search.threw` | search | getSearchResults threw: getSearchResults threw: Error: HDoujin answered HTTP 522 for /books |
-| ✗ | `filters.effect` | filters | applying a filter threw: getSearchResults threw: Error: HDoujin answered HTTP 522 for /books |
-| ✗ | `sort.effect` | sort | applying a sort threw: getSearchResults threw: Error: HDoujin answered HTTP 522 for /books |
+| ✗ | `search.threw` | search | getSearchResults threw: getSearchResults threw: Was there a typo in the url or port? |
+| ✗ | `sort.effect` | sort | applying a sort threw: getSearchResults threw: Was there a typo in the url or port? |
+| ⚠ | `lists.threw` | lists | lists browse threw: getListItems threw: Unable to connect. Is the computer able to access the url? |
+| ⚠ | `filters.effect` | filters | applying a filter threw: getSearchResults threw: Unable to connect. Is the computer able to access the url? |
 | ⚠ | `direct.noSample` | direct | no series id available to probe getSeriesPages |
 | ⚠ | `read.noSample` | core | no item available to sample the read path (search/lists returned nothing) |
 | ✓ | `info.capabilities` | core | declares 6 capability(ies) |
@@ -280,4 +280,4 @@ shows ⚠ even for a hard failure.
 | ✓ | `sort.options` | sort | getSortOptions returned 3 option(s) |
 | ✓ | `settings.descriptors` | settings | getSettings returned 1 descriptor(s) |
 
-_Updated 2026-12-31 by the nightly live audit ([`audit.ts`](audit.ts))._
+_Updated 2027-01-01 by the nightly live audit ([`audit.ts`](audit.ts))._
